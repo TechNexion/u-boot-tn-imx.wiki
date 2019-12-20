@@ -18,7 +18,7 @@
 | Supported u-boot branch| Instructions| 
 | ------------- |:-------------:|
 | [tn-imx_v2017.03_4.9.88_2.0.0_ga-test](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2017.03_4.9.88_2.0.0_ga-test)| [here](pico_imx8mq_uboot_v2017.03_4.9.88_2.0.0_ga)| 
-| [tn-imx_v2018.03_4.14.98_2.0.0_ga-wip](https://github.com/TechNexion/u-boot-edm/tree/tn-imx_v2018.03_4.14.98_2.0.0_ga-wip)| [here](pico_imx8mq_uboot_v2018.03_4.14.98_2.0.0_ga)| 
+| [tn-imx_v2018.03_4.14.98_2.0.0_ga-stable](https://github.com/TechNexion/u-boot-tn-imx/tree/tn-imx_v2018.03_4.14.98_2.0.0_ga-stable)| [here](pico_imx8mq_uboot_v2018.03_4.14.98_2.0.0_ga)|
 
 
 ## Compile linux kernel
@@ -26,7 +26,7 @@
 | Supported kernel branch| Instructions| 
 | ------------- |:-------------:|
 | [tn-imx_4.9.88_2.0.0_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.88_2.0.0_ga-test)| [here](pico_imx8mq_kernel_imx_4.9.88_2.0.0_ga)|
-| [tn-imx_4.14.98_2.0.0_ga-wip](https://github.com/TechNexion/linux/tree/tn-imx_4.14.98_2.0.0_ga-wip)| [here](pico_imx8mq_kernel_imx_4.14.98_2.0.0_ga)|
+| [tn-imx_4.14.98_2.0.0_ga-stable](https://github.com/TechNexion/linux-tn-imx/tree/tn-imx_4.14.98_2.0.0_ga-stable)| [here](pico_imx8mq_kernel_imx_4.14.98_2.0.0_ga)|
 
 ### The QCA wifi driver is an out-of-tree driver:
 
@@ -35,7 +35,7 @@ For QCA9377-3 SDIO interface, please use the driver below:
 
 ## Build Yocto for PICO-IMX8M
 * [Yocto 2.4 Rocko](https://github.com/TechNexion/edm-yocto-bsp/tree/rocko_4.9.y_GA)
-* [Yocto 2.5 Sumo](https://github.com/TechNexion/edm-yocto-bsp/tree/sumo_4.14.y_GA)
+* [Yocto 2.5 Sumo](https://github.com/TechNexion/tn-imx-yocto-manifest/tree/sumo_4.14.y_GA-stable)
 
 ## How to use i.mx mfgtool to flash u-boot/kernel/yocto image into on-board eMMC:
 [Use mfgtool "uuu" to flash eMMC](Use-mfgtool-%22uuu%22-to-flash-eMMC)
