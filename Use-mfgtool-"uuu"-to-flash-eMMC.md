@@ -98,12 +98,28 @@ Then, Set the boot jumpers to serial download mode.
 
 |Different instructions to flash image into eMMC|
 | :------------- |
-|**Burn image(.bz2) into eMMC**|
-| `.\uuu\windows64\uuu.exe -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2\*`|
-|**Burn image into eMMC**|
-| `.\uuu\windows64\uuu.exe -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`|
-|**Burn whole image(.bz2) to eMMC and boot loader to eMMC boot area**|
-| `.\uuu\windows64\uuu.exe -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2\*`|
+### For iMX6DL and iMX6Q
+**Burn image(.sdcard) into eMMC**
+
+`.\uuu\windows64\uuu.exe -b emmc_imx6_img imx6-SPL imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`
+
+### For iMX7D
+**Burn image(.sdcard) into eMMC**
+
+`.\uuu\windows64\uuu.exe -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`
+
+### For iMX8MM
+**Burn image(.bz2) into eMMC**
+
+`.\uuu\windows64\uuu.exe -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2\*`
+
+**Burn image into eMMC**
+
+`.\uuu\windows64\uuu.exe -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`
+
+**Burn whole image(.bz2) to eMMC and boot loader to eMMC boot area**
+
+`.\uuu\windows64\uuu.exe -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2\*`
 
 ```
 Note: The parameter 'emmc_all' would flash `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard` to 
