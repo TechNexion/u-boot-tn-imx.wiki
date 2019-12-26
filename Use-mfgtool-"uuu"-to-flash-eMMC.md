@@ -54,7 +54,6 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 | `sudo ./uuu/linux64/uuu -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`|
 |**Burn whole image(.bz2) to eMMC and boot loader to eMMC boot area**|
 | `sudo ./uuu/linux64/uuu -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`|
-
 ```
 Note: The parameter 'emmc_all' would flash `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard` to 
 eMMC and flash `imx-boot-pico-imx8mm-sd.bin` to boot0 partition of eMMC, 
