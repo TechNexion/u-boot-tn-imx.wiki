@@ -39,11 +39,11 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 |Different instructions to flash image into eMMC|
 | :------------- |
 ### For iMX6DL and iMX6Q
-|**Burn image(.sdcard) into eMMC**|
-| `sudo ./uuu/linux64/uuu -b emmc_imx6_img imx6-SPL imx6-u-boot fsl-image-qt5-validation-imx-pico-imx6.sdcard`|
+**Burn image(.sdcard) into eMMC**
+| `sudo ./uuu/linux64/uuu -b emmc_imx6_img imx6-SPL imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx6.sdcard`|
 ### For iMX7D
 |**Burn image(.sdcard) into eMMC**|
-| `sudo ./uuu/linux64/uuu -b emmc_imx7_img imx7-SPL imx7-u-boot fsl-image-qt5-validation-imx-pico-imx7.sdcard`|
+| `sudo ./uuu/linux64/uuu -b emmc_imx7_img imx7-SPL imx7-u-boot.img fsl-image-qt5-validation-imx-pico-imx7.sdcard`|
 ### For iMX8MM
 |**Burn image(.bz2) into eMMC**|
 | `sudo ./uuu/linux64/uuu -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`|
