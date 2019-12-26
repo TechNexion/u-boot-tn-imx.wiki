@@ -40,28 +40,28 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 ### For iMX6DL and iMX6Q
 **Burn image(.sdcard) into eMMC**
 
-`sudo ./uuu/linux64/uuu -b emmc_imx6_img imx6-SPL imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx6.sdcard`
+`sudo uuu/linux64/uuu -b emmc_imx6_img imx6/imx6-SPL imx6/imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx6.sdcard`
 
 ### For iMX7D
 **Burn image(.sdcard) into eMMC**
 
-`sudo ./uuu/linux64/uuu -b emmc_imx7_img imx7-SPL imx7-u-boot.img fsl-image-qt5-validation-imx-pico-imx7.sdcard`
+`sudo uuu/linux64/uuu -b emmc_imx7_img imx7/imx7-SPL imx7/imx7-u-boot.img fsl-image-qt5-validation-imx-pico-imx7.sdcard`
 
 ### For iMX8MM
 **Burn image(.bz2) into eMMC**
 
-`sudo ./uuu/linux64/uuu -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`
+`sudo uuu/linux64/uuu -b emmc_img imx8mm/pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`
 
 **Burn image into eMMC**
 
-`sudo ./uuu/linux64/uuu -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`
+`sudo uuu/linux64/uuu -b emmc_img imx8mm/pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`
 
 **Burn whole image(.bz2) to eMMC and boot loader to eMMC boot area**
 
-`sudo ./uuu/linux64/uuu -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`
+`sudo uuu/linux64/uuu -b emmc_all imx8mm/pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`
 ```
 Note: The parameter 'emmc_all' would flash `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard` to 
-eMMC and flash `imx-boot-pico-imx8mm-sd.bin` to boot0 partition of eMMC, 
+eMMC and flash `pico-imx8mm-flash.bin` boot0 partition of eMMC, 
 then enable boot partition of eMMC.
 ```
 
@@ -70,7 +70,7 @@ Wait few seconds to decompress, and it will start to flash to eMMC.
 
 Here,
 
-`imx-boot-pico-imx8mm-sd.bin` is the bootloader.
+`pico-imx8mm-flash.bin` is the bootloader.
 
 `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.
 
@@ -92,36 +92,36 @@ Then, Set the boot jumpers to serial download mode.
 
 6. Excute `uuu` to start flashing process. 
 
-> .\uuu\windows64\uuu.exe -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
+> uuu\windows64\uuu.exe -b emmc_all imx8mm\pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
 
 |Different instructions to flash image into eMMC|
 | :------------- |
 ### For iMX6DL and iMX6Q
 **Burn image(.sdcard) into eMMC**
 
-`.\uuu\windows64\uuu.exe -b emmc_imx6_img imx6-SPL imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`
+`uuu\windows64\uuu.exe -b emmc_imx6_img imx6\imx6-SPL imx6\imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`
 
 ### For iMX7D
 **Burn image(.sdcard) into eMMC**
 
-`.\uuu\windows64\uuu.exe -b emmc_imx7_img imx7-SPL imx7-u-boot.img fsl-image-qt5-validation-imx-pico-imx7.sdcard`
+`uuu\windows64\uuu.exe -b emmc_imx7_img imx7\imx7-SPL imx7\imx7-u-boot.img fsl-image-qt5-validation-imx-pico-imx7.sdcard`
 
 ### For iMX8MM
 **Burn image(.bz2) into eMMC**
 
-`.\uuu\windows64\uuu.exe -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2\*`
+`uuu\windows64\uuu.exe -b emmc_img imx8mm\pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2\*`
 
 **Burn image into eMMC**
 
-`.\uuu\windows64\uuu.exe -b emmc_img imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`
+`uuu\windows64\uuu.exe -b emmc_img imx8mm\pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`
 
 **Burn whole image(.bz2) to eMMC and boot loader to eMMC boot area**
 
-`.\uuu\windows64\uuu.exe -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2\*`
+`uuu\windows64\uuu.exe -b emmc_all imx8mm\pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2\*`
 
 ```
 Note: The parameter 'emmc_all' would flash `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard` to 
-eMMC and flash `imx-boot-pico-imx8mm-sd.bin` to boot0 partition of eMMC, 
+eMMC and flash `pico-imx8mm-flash.bin` to boot0 partition of eMMC, 
 then enable boot partition of eMMC.
 ```
 
@@ -130,7 +130,7 @@ Wait few seconds to decompress, and it will start to flash to eMMC.
 
 Here,
 
-`imx-boot-pico-imx8mm-sd.bin` is the bootloader.
+`pico-imx8mm-flash.bin` is the bootloader.
 
 `fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.
 
@@ -148,4 +148,4 @@ Please refer to `Use zadig to install winusb driver` chapter in `UUU.pdf` in [MF
 2. Enter shell mode is helpful to check `uuu` fails on what step.
 Add `-s` to enter shell mode. uuu.inputlog record all input commands
 you can use "uuu uuu.inputlog" next time to run all commands
-> .\uuu\windows64\uuu.exe -s -b emmc_all imx-boot-pico-imx8mm-sd.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
+> .\uuu\windows64\uuu.exe -s -b emmc_all imx8mm\pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
