@@ -143,8 +143,9 @@ Here,
 
 If it stops in `fastboot` mode, it might need to install USB driver under MS windows.
 Please refer to `Use zadig to install winusb driver` chapter in `UUU.pdf` in [MFGtool github](https://github.com/NXPmicro/mfgtools/releases)) 
-https://zadig.akeo.ie/
-[Zadig link](https://zadig.akeo.ie/))
+
+[Zadig link](https://zadig.akeo.ie/)
+
 ![uuu_troubleshooting_02.png](images/uuu/uuu_troubleshooting_02.png)
 
 2. Enter shell mode is helpful to check `uuu` fails on what step.
