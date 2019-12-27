@@ -74,7 +74,7 @@ Here,
 
 `pico-imx8mm-flash.bin` is the bootloader.
 
-`fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.`
+`fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.
 
 6. Once the flash process completes. Set the boot jumpers to `Boot from eMMC` and reset the board to boot from eMMC.
 
