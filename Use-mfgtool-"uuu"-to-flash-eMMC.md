@@ -99,7 +99,7 @@ Then, Set the boot jumpers to serial download mode.
 ### For iMX6DL and iMX6Q
 **Burn image(.sdcard) into eMMC**
 
-`uuu\windows64\uuu.exe -b emmc_imx6_img imx6\imx6-SPL imx6\imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx8mm.sdcard`
+`uuu\windows64\uuu.exe -b emmc_imx6_img imx6\imx6-SPL imx6\imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx6.sdcard`
 
 ### For iMX7D
 **Burn image(.sdcard) into eMMC**
