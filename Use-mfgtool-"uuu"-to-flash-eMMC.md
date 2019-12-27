@@ -49,7 +49,7 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 
 `sudo uuu/linux64/uuu -b emmc_imx7_img imx7/imx7-SPL imx7/imx7-u-boot.img fsl-image-qt5-validation-imx-pico-imx7.sdcard`
 
-### For iMX8MM
+### For iMX8M/i.MX8MM
 **Burn image(.bz2) into eMMC**
 
 `sudo uuu/linux64/uuu -b emmc_img imx8mm/pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`
