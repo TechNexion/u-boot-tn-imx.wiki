@@ -4,6 +4,8 @@ Here the mfgtool we use is mfgtools 3.0 - "uuu".
 This tool is able to be executed under windows and linux environment.
 
 ## Supported platform
+* [PICO-IMX6DL/PICO-IMX6Q](https://www.technexion.com/products/pico-compute-modules/detail/PICO-IMX6)
+* [PICO-IMX7D](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICOIMX7)
 * [PICO-IMX8MQ](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M)
 
 * [PICO-IMX8MM](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M-MINI)
@@ -40,7 +42,7 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 ### For iMX6DL and iMX6Q
 **Burn image(.sdcard) into eMMC**
 
-`sudo uuu/linux64/uuu -b emmc_imx6_img imx6/imx6-SPL imx6/imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx6.sdcard`
+`sudo uuu/linux64/uuu -b emmc_imx6_img imx6/imx6-SPL imx6/imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx6.sdcard` 
 
 ### For iMX7D
 **Burn image(.sdcard) into eMMC**
@@ -72,7 +74,7 @@ Here,
 
 `pico-imx8mm-flash.bin` is the bootloader.
 
-`fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.
+`fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2` is the sdcard image compressed with .bz2 format.`
 
 6. Once the flash process completes. Set the boot jumpers to `Boot from eMMC` and reset the board to boot from eMMC.
 
@@ -92,7 +94,7 @@ Then, Set the boot jumpers to serial download mode.
 
 6. Excute `uuu` to start flashing process. 
 
-> uuu\windows64\uuu.exe -b emmc_all imx8mm\pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
+`uuu\windows64\uuu.exe -b emmc_all imx8mm\pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`
 
 |Different instructions to flash image into eMMC|
 | :------------- |
@@ -151,4 +153,4 @@ Please refer to `Use zadig to install winusb driver` chapter in `UUU.pdf` in [MF
 2. Enter shell mode is helpful to check `uuu` fails on what step.
 Add `-s` to enter shell mode. uuu.inputlog record all input commands
 you can use "uuu uuu.inputlog" next time to run all commands
-> .\uuu\windows64\uuu.exe -s -b emmc_all imx8mm\pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*
+`uuu\windows64\uuu.exe -s -b emmc_all imx8mm\pico-imx8mm-flash.bin fsl-image-qt5-validation-imx-pico-imx8mm.sdcard.bz2/*`
