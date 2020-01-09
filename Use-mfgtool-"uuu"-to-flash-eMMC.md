@@ -7,9 +7,8 @@ This tool is able to be executed under windows and linux environment.
 * [PICO-IMX6DL/PICO-IMX6Q](https://www.technexion.com/products/pico-compute-modules/detail/PICO-IMX6)
 * [PICO-IMX7D](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICOIMX7)
 * [PICO-IMX8MQ](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M)
-
+* [EDM-IMX8MQ](https://www.technexion.com/products/system-on-modules/edm/edm-modules/detail/EDM-IMX8M)
 * [PICO-IMX8MM](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M-MINI)
-
 * [FLEX-IMX8MM](https://www.technexion.com/products/system-on-modules/flex/flex-modules/detail/FLEX-IMX8M-MINI)
 
 ## Mfgtools "uuu" on TechNexion github:
