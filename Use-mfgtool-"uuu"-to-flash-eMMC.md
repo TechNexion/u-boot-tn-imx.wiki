@@ -4,6 +4,7 @@ Here the mfgtool we use is mfgtools 3.0 - "uuu".
 This tool is able to be executed under windows and linux environment.
 
 ## Supported platform
+* [PICO-IMX6UL/PICO-IMX6ULL](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX6UL)
 * [PICO-IMX6DL/PICO-IMX6Q](https://www.technexion.com/products/pico-compute-modules/detail/PICO-IMX6)
 * [PICO-IMX7D](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICOIMX7)
 * [PICO-IMX8MQ](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M)
@@ -37,6 +38,11 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 
 |Different instructions to flash image into eMMC|
 | :------------- |
+
+### For iMX6UL and iMX6ULL
+**Burn image(.sdcard) into eMMC**
+
+`sudo uuu/linux64/uuu -b emmc_imx7_img imx6ul/imx6ul-SPL imx6ul/imx6ul-u-boot.img fsl-image-qt5-validation-imx-pico-imx6ul.sdcard`
 
 ### For iMX6DL and iMX6Q
 **Burn image(.sdcard) into eMMC**
@@ -97,6 +103,11 @@ Then, Set the boot jumpers to serial download mode.
 
 |Different instructions to flash image into eMMC|
 | :------------- |
+### For iMX6UL and iMX6ULL
+**Burn image(.sdcard) into eMMC**
+
+`uuu\windows64\uuu.exe -b emmc_imx7_img imx6ul\imx6ul-SPL imx6ul\imx6ul-u-boot.img fsl-image-qt5-validation-imx-pico-imx6ul.sdcard`
+
 ### For iMX6DL and iMX6Q
 **Burn image(.sdcard) into eMMC**
 
