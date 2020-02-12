@@ -15,7 +15,7 @@ This tool is able to be executed under windows and linux environment.
 ## Mfgtools "uuu" on TechNexion github:
 https://github.com/TechNexion/imx-mfgtools-tn
 
-Download: [prebuilt binary](ftp://ftp.technexion.net/development_resources/development_tools/installer/imx-mfg-uuu-tool_20200204.zip)
+Download: [prebuilt binary](ftp://ftp.technexion.net/development_resources/development_tools/installer/imx-mfg-uuu-tool_20200212.zip)
 
 (Note. `libusb-1.0.dll` is required for `uuu` to be excuted under MS windows. But it's absent in the link above.)
 
@@ -42,7 +42,7 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 ### For iMX6UL and iMX6ULL
 **Burn image(.sdcard) into eMMC**
 
-`sudo uuu/linux64/uuu -b emmc_imx7_img imx6ul/imx6ul-SPL imx6ul/imx6ul-u-boot.img fsl-image-qt5-validation-imx-pico-imx6ul.sdcard`
+`sudo uuu/linux64/uuu -b emmc_imx6ul_img imx6ul/imx6ul-SPL imx6ul/imx6ul-u-boot.img fsl-image-qt5-validation-imx-pico-imx6ul.sdcard`
 
 ### For iMX6DL and iMX6Q
 **Burn image(.sdcard) into eMMC**
@@ -106,7 +106,7 @@ Then, Set the boot jumpers to serial download mode.
 ### For iMX6UL and iMX6ULL
 **Burn image(.sdcard) into eMMC**
 
-`uuu\windows64\uuu.exe -b emmc_imx7_img imx6ul\imx6ul-SPL imx6ul\imx6ul-u-boot.img fsl-image-qt5-validation-imx-pico-imx6ul.sdcard`
+`uuu\windows64\uuu.exe -b emmc_imx6ul_img imx6ul\imx6ul-SPL imx6ul\imx6ul-u-boot.img fsl-image-qt5-validation-imx-pico-imx6ul.sdcard`
 
 ### For iMX6DL and iMX6Q
 **Burn image(.sdcard) into eMMC**
