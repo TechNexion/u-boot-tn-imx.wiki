@@ -1,5 +1,6 @@
 ## Compile u-boot
 > make pico-imx8mq_defconfig 
+
 > make
 
 ## Generate bootloader binary and deploy
