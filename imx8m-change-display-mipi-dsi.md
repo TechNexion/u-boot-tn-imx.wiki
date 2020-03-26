@@ -28,7 +28,7 @@ To specify the resolution for HDMI output:
 
 ### Step 2. Change resolution settings in `weston.ini` to correct coordinate of touch panel for 5 inch MIPI panel
 
-> [output] 
+> [output]  
 > #name=HDMI-A-1  
 > #mode=1920x1080@60  
 > #transform=90  
