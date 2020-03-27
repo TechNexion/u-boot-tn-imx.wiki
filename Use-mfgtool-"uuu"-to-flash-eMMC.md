@@ -15,7 +15,7 @@ This tool is able to be executed under windows and linux environment.
 ## Mfgtools "uuu" on TechNexion github:
 https://github.com/TechNexion/imx-mfgtools-tn
 
-Download: [prebuilt binary](ftp://ftp.technexion.net/development_resources/development_tools/installer/imx-mfg-uuu-tool_20200212.zip)
+Download: [prebuilt binary](ftp://ftp.technexion.net/development_resources/development_tools/installer/imx-mfg-uuu-tool_2020327.zip)
 
 (Note. `libusb-1.0.dll` is required for `uuu` to be excuted under MS windows. But it's absent in the link above.)
 
