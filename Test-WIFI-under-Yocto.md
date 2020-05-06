@@ -92,7 +92,7 @@ First of all, the QCA9377 kernel driver module has not enable the P2P node in de
 
 For more detail information for building the wifi module, please refer to the following link.
 
-[How ot enable the P2P node in wifi module](https://github.com/TechNexion/qcacld-2.0)
+[How to enable the P2P node in wifi module](https://github.com/TechNexion/qcacld-2.0)
 
 
 ***
@@ -257,6 +257,7 @@ There are so many ways to find or scan the SSID of access point that we just set
 
 You can use your cell phone to connect to the hotspot(myAP) as usual and start using the Internet or networking.
 
+***
 
 ### Troubleshooting
 1. Duplicated AP name shows when scanning wifi hotspots:
