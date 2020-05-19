@@ -44,7 +44,7 @@ Then, attach a USB Type-C peripheral cable to the board, and the other end to th
 
 `sudo uuu/linux64/uuu -b emmc_imx6ul_img imx6ul/imx6ul-SPL imx6ul/imx6ul-u-boot.img fsl-image-qt5-validation-imx-pico-imx6ul.sdcard`
 
-### For iMX6DL and iMX6Q
+### For iMX6Solo, iMX6DL and iMX6Q
 **Burn image(.sdcard) into eMMC**
 
 `sudo uuu/linux64/uuu -b emmc_imx6_img imx6/imx6-SPL imx6/imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx6.sdcard` 
@@ -108,7 +108,7 @@ Then, Set the boot jumpers to serial download mode.
 
 `uuu\windows64\uuu.exe -b emmc_imx6ul_img imx6ul\imx6ul-SPL imx6ul\imx6ul-u-boot.img fsl-image-qt5-validation-imx-pico-imx6ul.sdcard`
 
-### For iMX6DL and iMX6Q
+### For iMX6Solo, iMX6DL and iMX6Q
 **Burn image(.sdcard) into eMMC**
 
 `uuu\windows64\uuu.exe -b emmc_imx6_img imx6\imx6-SPL imx6\imx6-u-boot.img fsl-image-qt5-validation-imx-pico-imx6.sdcard`
