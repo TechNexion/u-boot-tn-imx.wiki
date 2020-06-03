@@ -8,7 +8,7 @@
 
 | Supported u-boot branch| Instructions| 
 | ------------- |:-------------:|
-| [tn-imx_v2018.03_4.14.98_2.0.0_ga-stable](https://github.com/TechNexion/u-boot-tn-imx/tree/tn-imx_v2018.03_4.14.98_2.0.0_ga-stable)| [here](edm_imx8mq_uboot_v2018.03_4.14.98_2.0.0_ga)|
+| [tn-imx_v2018.03_4.14.98_2.0.0_ga-stable](https://github.com/TechNexion/u-boot-tn-imx/tree/tn-imx_v2018.03_4.14.98_2.0.0_ga-stable)| [here](pico_imx8mq_uboot_v2018.03_4.14.98_2.0.0_ga)|
 
 
 ## Compile linux kernel
