@@ -15,7 +15,6 @@
 
 | Supported kernel branch| Instructions| 
 | ------------- |:-------------:|
-| [tn-imx_4.9.88_2.0.0_ga-test](https://github.com/TechNexion/linux/tree/tn-imx_4.9.88_2.0.0_ga-test)| [here](pico_imx8mq_kernel_imx_4.9.88_2.0.0_ga)|
 | [tn-imx_4.14.98_2.0.0_ga-stable](https://github.com/TechNexion/linux-tn-imx/tree/tn-imx_4.14.98_2.0.0_ga-stable)| [here](pico_imx8mq_kernel_imx_4.14.98_2.0.0_ga)|
 
 ### The QCA wifi driver is an out-of-tree driver:
