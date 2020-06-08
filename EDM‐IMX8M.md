@@ -4,6 +4,20 @@
 [Prepare toolchain for ARM64](Prepare-toolchain-for-ARM64)
 
 
+## Set up boot jumpers for different boot modes
+### EDM-IMX8M(SOM) with EDM-WIZARD(Baseboard)
+
+### Refer boot mode table on EDM-WIZARD
+![edm-imx8m-wizard_boot-mode.png](images/boot_mode/edm-imx8m-wizard_boot-mode.png)
+### Boot from serial download (01100110)
+![edm-imx8m-wizard_serial_download.png](images/boot_mode/edm-imx8m-wizard_serial_download.png)
+### Boot from eMMC of CPU module (01100101)
+![edm-imx8m-wizard_emmc.png](images/boot_mode/edm-imx8m-wizard_emmc.png)
+### Boot from SD of baseboard (10111001)
+ Need rework EDM-IMX8M SDIO part and plug-in CLIX-SD onto EDM-WIZARD board
+ ![edm-imx8m-wizard_sd.png](images/boot_mode/edm-imx8m-wizard_sd.png)
+
+
 ## Compile u-boot
 
 | Supported u-boot branch| Instructions| 
