@@ -4,11 +4,11 @@
 ## Set up boot switchs for different boot modes
 ### XORE-IMX8MM(SOM) with XORE-WIZARD(Baseboard)
 ### Boot from serial download
-
+![xore-imx8mm-wizard_serial_download.png](images/boot_mode/xore-imx8mm-wizard_serial_download.png)
 ### Boot from eMMC of CPU module
-
+![xore-imx8mm-wizard_emmc.png](images/boot_mode/xore-imx8mm-wizard_emmc.png)
 ### Boot from SD of baseboard
-
+![xore-imx8mm-wizard_sd.png](images/boot_mode/xore-imx8mm-wizard_sd.png)
 ## Prepare toolchain for i.MX8
 
 [Prepare toolchain for ARM64](https://www.technexion.com/support/knowledgebase/preparing-a-toolchain-for-building-arm-binaries-on-x86-hosts/)
