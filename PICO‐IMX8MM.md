@@ -13,6 +13,9 @@
 ### PICO-IMX8MM(SOM) with PICO-WIZARD(Baseboard) 
 <img src="https://d15z4ngi7vchau.cloudfront.net/media/catalog/product/p/i/pico-wizard-imx8m.png" width="200">
 
+|Boot from serial download|Boot from eMMC of CPU module|Boot from SD of baseboard|
+|---|---|---|
+|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-wizard_serial_download.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-wizard_emmc.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-wizard_sd.png" width="250">|
 
 
 ## Prepare toolchain for i.MX8
