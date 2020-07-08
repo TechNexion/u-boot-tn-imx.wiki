@@ -1,13 +1,22 @@
 ## Product information
 [PICO-IMX8M](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M)
 ## Set up boot jumpers for different boot modes
-### PICO-IMX8M(SOM) with PICO-PI-IMX8M(Baseboard)
-### Boot from serial download
-![pico-imx8m-pi_serial_download.png](images/boot_mode/pico-imx8m-pi_serial_download.png)
-### Boot from eMMC of CPU module
-![pico-imx8m-pi_emmc.png](images/boot_mode/pico-imx8m-pi_emmc.png)
-### Boot from SD of baseboard
-![pico-imx8m-pi_emmc.png](images/boot_mode/pico-imx8m-pi_sd.png)
+### PICO-IMX8M(SOM) with PICO-PI-IMX8M(Baseboard) 
+<img src="https://d15z4ngi7vchau.cloudfront.net/media/catalog/product/p/i/picopiimx8m-web.jpg" width="200">
+
+|Boot from serial download|Boot from eMMC of CPU module|Boot from SD of baseboard|
+|---|---|---|
+|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-pi_serial_download.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-pi_emmc.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-pi_sd.png" width="250">|
+
+### PICO-IMX8M(SOM) with PICO-WIZARD(Baseboard) 
+<img src="https://d15z4ngi7vchau.cloudfront.net/media/catalog/product/p/i/pico-wizard-imx8m.png" width="200">
+
+|Boot from serial download|Boot from eMMC of CPU module|Boot from SD of baseboard|
+|---|---|---|
+|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-wizard_serial_download.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-wizard_emmc.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-wizard_sd.png" width="250">|
+
+
+
 ## Prepare toolchain for i.MX8
 
 [Prepare toolchain for ARM64](Prepare-toolchain-for-ARM64)
