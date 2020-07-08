@@ -10,8 +10,6 @@
 |---|---|---|
 |<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-pi_serial_download.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-pi_emmc.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-pi_sd.png" width="250">|
 
-
-## Set up boot jumpers for different boot modes
 ### PICO-IMX8MM(SOM) with PICO-WIZARD(Baseboard) 
 <img src="https://d15z4ngi7vchau.cloudfront.net/media/catalog/product/p/i/pico-wizard-imx8m.png" width="200">
 
