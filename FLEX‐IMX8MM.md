@@ -4,16 +4,22 @@
 
 ## Set up boot switchs for different boot modes
 ### FLEX-IMX8MM(SOM) with FLEX-PI(Baseboard)
-### Boot from serial download
-![flex-imx8m-pi_serial_download.png](images/boot_mode/flex-imx8m-pi_serial_download.png)
-### Boot from eMMC of CPU module
-![flex-imx8m-pi_emmc.png](images/boot_mode/flex-imx8m-pi_emmc.png)
-### Boot from SD of baseboard
-![flex-imx8m-pi_sd.png](images/boot_mode/flex-imx8m-pi_sd.png)
+<img src="https://d15z4ngi7vchau.cloudfront.net/media/catalog/product/f/l/flexpiimx8mmini-kit_1.jpg" width="200">
+
+|Boot from serial download|Boot from eMMC of CPU module|Boot from SD of baseboard|
+|---|---|---|
+|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/flex-imx8m-pi_serial_download.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/flex-imx8m-pi_emmc.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/flex-imx8m-pi_sd.png" width="250">|
+
+### FLEX-IMX8MM(SOM) with FLEX-WIZARD(Baseboard) 
+<img src="https://d15z4ngi7vchau.cloudfront.net/media/catalog/product/f/l/flexwizardimx8mmini2.jpg" width="200">
+
+|Boot from serial download|Boot from eMMC of CPU module|Boot from SD of baseboard|
+|---|---|---|
+|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/flex-imx8m-wizard_serial_download.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/flex-imx8m-wizard_emmc.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/flex-imx8m-wizard_sd.png" width="250">|
+
 ## Prepare toolchain for i.MX8
 
 [Prepare toolchain for ARM64](https://www.technexion.com/support/knowledgebase/preparing-a-toolchain-for-building-arm-binaries-on-x86-hosts/)
-
 
 ## Compile u-boot
 | Supported u-boot branch| Instructions| 
@@ -51,3 +57,4 @@ For QCA9377-3 SDIO interface, please use the driver below:
 * [OV5645 MIPI-CSI2 camera](Test-OV5645-MIPI-CSI2-camera-for-i.mx8)   
 * [Video playback with HW decoder](Video-playback-with-HW-decoder-for-i.mx8)
 * [TechNexion VoiceHat](https://github.com/TechNexion/tfa98xx/wiki)
+
