@@ -24,6 +24,14 @@ Silicon 2.1 won't support Linux 4.9.51 and 4.9.88 BSP(Yocto 2.4).
 The reason is SPL can't boot on new silicon.
 MfgTool v2 is based on Linux 4.9.51 BSP, so it can't apply for silicon 2.1(or newer) anymore.
 ```
+
+```
+The DDR frequency can not be lower than 667 MTS on i.mx8MQ silicon rev 2.0. So the DDR frequency changes between 3200/667 MTS in linux.
+But the DDR frequency can be lower than 667 MTS on i.mx8MQ silicon rev 2.1. So the DDR frequency changes between 3200/400/100 MTS in linux.
+Please update u-boot
+
+```
+
 Please change to use `uuu`(universal update utility): 
 [Use mfgtool to flash eMMC (can't work on i.mx8mq silicon rev2.1) ](Use-mfgtool-to-flash-eMMC)
 
