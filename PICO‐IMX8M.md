@@ -28,8 +28,8 @@ MfgTool v2 is based on Linux 4.9.51 BSP, so it can't apply for silicon 2.1(or ne
 ```
 The DDR frequency can not be lower than 667 MTS on i.mx8MQ silicon rev 2.0. So the DDR frequency changes between 3200/667 MTS in linux.
 But the DDR frequency can be lower than 667 MTS on i.mx8MQ silicon rev 2.1. So the DDR frequency changes between 3200/400/100 MTS in linux.
-Please update u-boot
-
+Please update u-boot: 
+https://github.com/TechNexion/u-boot-tn-imx/commit/a5a39eea7f6762352c17a48d130a93f41a5362fd
 ```
 
 Please change to use `uuu`(universal update utility): 
