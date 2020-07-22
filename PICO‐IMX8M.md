@@ -15,7 +15,18 @@
 |---|---|---|
 |<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-wizard_serial_download.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-wizard_emmc.png" width="250">|<img src="https://raw.githubusercontent.com/wiki/TechNexion/u-boot-tn-imx/images/boot_mode/pico-imx8m-wizard_sd.png" width="250">|
 
+## Impact of i.mx8mq silicon rev 2.1:
 
+**20200722 update:**
+```
+i.mx8MQ silicon 2.0 is EOL. The new TechNexion i.mx8mq module will come with i.mx8MQ silicon 2.1.
+Silicon 2.1 won't support Linux 4.9.51 and 4.9.88 BSP. The reason is SPL can't boot on new silicon.
+MfgTool v2 is based on Linux 4.9.51 BSP, so it can't apply for silicon 2.1(or newer) anymore.
+```
+Please change to use `uuu`(universal update utility): 
+[Use mfgtool to flash eMMC (can't work on i.mx8mq silicon rev2.1) ](Use-mfgtool-to-flash-eMMC)
+
+`uuu` is compatible with silicon 2.0, 2.1 and newer. 
 
 ## Prepare toolchain for i.MX8
 
