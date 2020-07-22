@@ -20,7 +20,8 @@
 **20200722 update:**
 ```
 i.mx8MQ silicon 2.0 is EOL. The new TechNexion i.mx8mq module will come with i.mx8MQ silicon 2.1.
-Silicon 2.1 won't support Linux 4.9.51 and 4.9.88 BSP. The reason is SPL can't boot on new silicon.
+Silicon 2.1 won't support Linux 4.9.51 and 4.9.88 BSP(Yocto 2.4). 
+The reason is SPL can't boot on new silicon.
 MfgTool v2 is based on Linux 4.9.51 BSP, so it can't apply for silicon 2.1(or newer) anymore.
 ```
 Please change to use `uuu`(universal update utility): 
