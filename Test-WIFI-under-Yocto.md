@@ -1,4 +1,4 @@
-## Test WIFI STA mode under Yocto 2.2/2.4/2.5:
+## Test WIFI STA mode under Yocto 2.2/2.4/2.5/later:
 
 ### WIFI connection
 Check if the wifi module is loaded.
@@ -44,7 +44,7 @@ Test if wifi actually works.
 ```
 For the next boot, connman will automatically connect to the hotspot you used before.
 
-## Test WIFI AP mode under Yocto 2.2/2.4/2.5:
+## Test WIFI AP mode under Yocto 2.2/2.4/2.5/later:
 
 Connect ethernet cable and get IP from DHCP server.
 ```

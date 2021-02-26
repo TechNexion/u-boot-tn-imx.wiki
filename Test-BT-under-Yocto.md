@@ -1,4 +1,4 @@
-## Test BT under Yocto 2.5:
+## Test BT under Yocto 2.5/later:
 Make sure bluetooth device for testing is able to be scanned.
 
 ### BT Scan
