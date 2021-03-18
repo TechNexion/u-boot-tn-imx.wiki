@@ -11,12 +11,13 @@ This tool is able to be executed under windows and linux environment.
 * [EDM-IMX8MQ](https://www.technexion.com/products/system-on-modules/edm/edm-modules/detail/EDM-IMX8M)
 * [PICO-IMX8MM](https://www.technexion.com/products/system-on-modules/pico/pico-compute-modules/detail/PICO-IMX8M-MINI)
 * [FLEX-IMX8MM](https://www.technexion.com/products/system-on-modules/flex/flex-modules/detail/FLEX-IMX8M-MINI)
+* [EDM-G-IMX8MP](https://www.technexion.com/products/system-on-modules/edm-g/edm-g-compute-modules/detail/EDM-G-IMX8M-PLUS)
 
 
 ## Mfgtools "uuu" on TechNexion github:
 https://github.com/TechNexion/imx-mfgtools-tn
 
-Download: [prebuilt binary](ftp://ftp.technexion.net/development_resources/development_tools/installer/imx-mfg-uuu-tool_20200629.zip)
+Download: [prebuilt binary](ftp://ftp.technexion.net/development_resources/development_tools/installer/imx-mfg-uuu-tool_20210311.zip)
 
 (Note. `libusb-1.0.dll` is required for `uuu` to be excuted under MS windows. But it's absent in the link above.)
 
