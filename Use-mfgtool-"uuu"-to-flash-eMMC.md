@@ -31,7 +31,7 @@ please refer to `UUU.pdf` in the link above.
 2. First, Set the boot jumpers to `Boot from serial download`.
 Then, attach a USB Type-C peripheral cable to the board, and the other end to the host PC. 
 
-3. Download Yocto release image from [TechNexion FTP](ftp://ftp.technexion.net/demo_software/).
+3. Download Yocto release image from [TechNexion file server](https://download.technexion.com/demo_software/).
 
 4. Extract xxx_yocto_xxx.zip, and there are `bootloader binary` and `yocto image` inside.
 ![uuu_linux_demo_01.png](images/uuu/uuu_linux_demo_01.png)
