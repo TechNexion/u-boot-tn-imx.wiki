@@ -1,6 +1,6 @@
 
 ## Product information
-[EDM-G-IMX8MM](https://www.technexion.com/products/system-on-modules/edm-g/edm-g-compute-modules/detail/EDM-G-IMX8M-PLUS)
+[EDM-G-IMX8MP](https://www.technexion.com/products/system-on-modules/edm-g/edm-g-compute-modules/detail/EDM-G-IMX8M-PLUS)
 
 ## Set up boot jumpers for different boot modes
 ### EDM-G-IMX8MP(SOM) with WB-EDM-G(Baseboard) 
